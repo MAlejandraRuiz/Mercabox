@@ -1,13 +1,3 @@
-"""Carga el dataset de MercaBox en la base "mercabox" de MongoDB Atlas.
-
-Uso (desde la carpeta datos/):
-    pip install pymongo
-    python cargar.py
-
-El script pide la cadena de conexión de Atlas (mongodb+srv://usuario:clave@host/).
-También puedes dejarla en la variable de entorno MONGO_URI para no escribirla cada vez.
-No subas tu cadena de conexión al repositorio.
-"""
 import json
 import os
 from getpass import getpass
